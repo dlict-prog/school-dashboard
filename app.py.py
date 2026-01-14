@@ -13,7 +13,7 @@ st.markdown("""
 
 # 2. เชื่อมต่อ Google Sheet (ดึงข้อมูล Real-time)
 # อย่าลืม Publish Google Sheet เป็น CSV ก่อน
-SHEET_ID = "YOUR_GOOGLE_SHEET_ID_HERE"
+SHEET_ID = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQSU-in31KI7CdcSwK-C7grxXRXXF584SSkm7C84Kcp4bSw5XszzpRX9awTpVJ3iTQmG0lHKvqkLi7_/pub?gid=81353667&single=true&output=csv"
 SHEET_URL = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=csv"
 
 @st.cache_data(ttl=60) # อัปเดตข้อมูลใหม่จาก Sheet ทุก 60 วินาที
