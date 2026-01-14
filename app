@@ -90,3 +90,4 @@ st.plotly_chart(fig, use_container_width=True)
 st.subheader("📋 ตารางข้อมูลโดยละเอียด")
 cols_to_display = ['รหัสโรงเรียน', 'ชื่อโรงเรียน', 'รวมก่อนประถม', 'รวมประถม', 'รวมม.ต้น', target_col]
 st.dataframe(filtered_df[cols_to_display], use_container_width=True, hide_index=True)
+
